@@ -14,7 +14,7 @@ SQLite 3.54.1 官方 amalgamation 随驱动源码编译，启用线程安全，�
 
 设计遵守以下已有合同：
 
-- [语言规范](https://github.com/scoop-lang/scoop/blob/main/docs/specs/SCOOP-SPEC.md) 3.2、9.5 的普通泛型接口与 `@GenerateWith`，宿主进程按[生成器协议](https://github.com/scoop-lang/scoop/blob/main/docs/milestone47/PROTOCOL.md)查询类型和成员。
+- [语言规范](https://github.com/scoop-lang/scoop/blob/main/docs/specs/SCOOP-SPEC.md) 3.2、9.5 的普通泛型接口与 `@GenerateWith`，宿主进程按[生成器协议](https://github.com/scoop-lang/scoop/blob/main/docs/generator-protocol/PROTOCOL.md)查询类型和成员。
 - 同一规范 11.9.1～11.9.3、11.18：Job、取消、executor、blocking、确定性资源释放。
 - [异步 I/O 规范](https://github.com/scoop-lang/scoop/blob/main/docs/specs/SCOOP-ASYNCIO-SPEC.md)第 3 节：结果选择与原生请求结束分开协调，AsyncCloseable/useAsync。
 - [并发库规范](https://github.com/scoop-lang/scoop/blob/main/docs/specs/SCOOP-CONCURRENT-SPEC.md)第 5 节：managed BlockingTaskPool 与执行登记的退出义务。
