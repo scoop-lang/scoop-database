@@ -18,7 +18,7 @@ val row = Rows.encodeToRow(User(7L), User.Companion)
 val user = Rows.decodeFromRow(row, User.Companion)
 ```
 
-`@GenerateWith` 选择需要的方向，可以只生成读或写。`RowWriter.writeRow` 通过 `RowBuilder.put` 写入完整列值；`RowReader.readRow` 通过 `RowInput.required/optional` 取得 RowCell。生成的 reader 在调用构造器前执行 `finish()`。手写 reader 也可以提前检查，直接返回时由入口完成未知列检查。`ResultStream<Row>.decodeRecords(reader)` 按需映射并接管源流的消费与关闭，映射失败时关闭源流。构建时的宿主程序注册见[仓库说明](../../README.md#构建与测试)。
+`@GenerateWith` 选择需要的方向，可以只生成读或写。`RowWriter.writeRow` 通过 `RowBuilder.put` 写入完整列值；`RowReader.readRow` 通过 `RowInput.required/optional` 取得 RowCell。生成的 reader 在调用构造器前执行 `finish()`。手写 reader 也可以提前检查，直接返回时由入口完成未知列检查。`ResultStream<Row>.decodeRecords(reader)` 按需映射并接管源流的消费与关闭，映射失败时关闭源流。编译器会自动调用宿主工具链随附的 `scoop-db-generator`。
 
 生成器按构造参数名读取列。`@DbColumn` 支持改名、要求列出现（`required`）、写出可空字段的 `None`（`emitNull`）和忽略（`ignore`）。缺列可触发构造参数默认值，显式 Null 交给字段映射。使用 `RowDecodingOptions(UnknownColumnPolicy.Reject)` 可以拒绝未读取的列。遇到重名列时，先用 `Row.select` 按序号投影并重命名。
 

@@ -13,7 +13,7 @@ SQLite 驱动，实现 `scoop.db.sql.TransactionalSqlConnection`。随库包含 
 "scoop:scoop.db.sqlite" = { path = "../scoop-database/packages/scoop.db.sqlite", version = "0.1.0" }
 ```
 
-[record 示例](../../examples/records/README.md)包含生成器注册与运行命令。程序从普通 record 生成参数，在事务中写入，再按列名逐行读取结果。
+[record 示例](../../examples/records/README.md)包含使用工具链内置生成器的运行命令。程序从普通 record 生成参数，在事务中写入，再按列名逐行读取结果。
 
 `SqliteDataSource(SqliteLocation.Memory)` 每次 connect 创建独立内存库。文件使用 `SqliteLocation.File(Path.fromString(...))`，读取文件还需直接依赖 scoop.platform。File 拒绝空路径和裸 `:memory:`，不把路径当 URI。`SqliteOptions(readOnly, busyTimeout)` 不改变 journal mode 或其他应用 PRAGMA；busyTimeout 默认为零。
 

@@ -4,13 +4,13 @@
 
 ## 1. 范围与依赖
 
-三个库在独立的 `scoop-database` 仓库中维护，不随 Scoop sysroot 构建或分发。仓库根为普通 Cone workspace，成员位于 `packages/`，库间通过显式相对 path 依赖连接；外部应用通过 path 或 Git/subdir 选择源码。公开坐标与 package 名称继续使用 `scoop:scoop.db`、`scoop:scoop.db.sql`、`scoop:scoop.db.sqlite`，但不能用无来源的版本依赖把它们当作 sysroot 系统库。core、std、platform、asyncio 和测试库仍从用户安装的 Scoop 工具链消费。
+数据库 Cone 的坐标是 `scoop:scoop.db`、`scoop:scoop.db.sql` 和 `scoop:scoop.db.sqlite`，在独立的 `scoop-database` 仓库中维护。仓库根为普通 Cone workspace，成员位于 `packages/`。库间通过相对 path 依赖连接，外部应用可通过 path 或 Git/subdir 选择源码。core、std、platform 和测试库来自所选工具链的目标包，asyncio 由 PM 从 registry 获取。
 
 `examples/records` 是独立 executable 成员，使用同一组源码库完成 record 往返。项目的 build/test/run 使用现有 Scoop 命令，不复制编译器、runtime 或系统库，不增加构建协议。依赖解析遵守上游[包管理规范](https://github.com/scoop-lang/scoop/blob/main/docs/specs/SCOOP-PACKAGE-SPEC.md)。
 
 公共层只规定逻辑 Connection、DataSource、ResultStream、异步生命周期和可选的表格 Row 映射。SQL Statement、参数与事务属于 `scoop.db.sql`；SQLite 原生连接和调用属于 `scoop.db.sqlite`。HBase cells 和 Cosmos 文档不必转换为 Row，本期不实现这两个驱动。
 
-record 是应用的普通 struct/class。表格映射的接口、列注解和值转换均由 `scoop.db.row` 定义。宿主程序 `scoop-db-generator` 使用 Scoop 的 `generator/generate` 协议（版本 2），在编译期为 `@GenerateWith("scoop.db", ["RowWriter<T>", "RowReader<T>"])` 选中的缺失方法生成普通 Scoop 正文。可以分别选择读、写，或手写其中任一方法。调用方通过 `--generator scoop.db=<宿主程序路径>` 注册工具。SQL 文本、事务和参数顺序仍由应用指定。
+record 是应用的普通 struct/class。表格映射的接口、列注解和值转换均由 `scoop:scoop.db` Cone 的 `scoop.db.row` 包定义。宿主工具链随 `scoopc` 安装 `scoop-db-generator`。编译器按名称 `scoop.db` 自动调用该程序，通过 `generator/generate` 协议（版本 2）为 `@GenerateWith("scoop.db", ["RowWriter<T>", "RowReader<T>"])` 选中的缺失方法生成普通 Scoop 正文。可以分别选择读、写，或手写其中任一方法。SQL 文本、事务和参数顺序仍由应用指定。
 
 ## 2. 公共资源与异步调用
 

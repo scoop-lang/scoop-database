@@ -1,4 +1,4 @@
-format = 1
+format = 2
 
 [[resolutions]]
 root = "examples/records"
@@ -35,8 +35,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -49,8 +51,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -148,8 +152,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -162,8 +168,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -230,8 +238,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -244,8 +254,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -322,8 +334,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -336,8 +350,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -418,8 +434,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -432,8 +450,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -524,8 +544,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -538,8 +560,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
@@ -637,8 +661,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.asyncio"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.asyncio/0.1.0.tar.zst"
+sha256 = "b1ed5e9a12673a50d4c8d7cae41ce70701d9926007b09ea4c9e7b4109d5af82e"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.concurrent:0.1.0"
@@ -651,8 +677,10 @@ dependencies = [
 test-dependencies = []
 
 [resolutions.nodes.source]
-kind = "sysroot"
-name = "scoop.concurrent"
+kind = "registry"
+registry = "https://registry.scoop-lang.org/"
+archive = "archives/scoop/scoop.concurrent/0.1.0.tar.zst"
+sha256 = "c82fc0e1a483b28d1a30b3ca0919e19e911dd2c0ba050d60c96478c4b89e81fb"
 
 [[resolutions.nodes]]
 coordinate = "scoop:scoop.core:0.1.0"
